@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoVideo Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>AutoVideo Studio</h1>
+  <p class="lead">A personal desktop tool that turns car news into narrated videos and uploads them to its owner's own YouTube channel.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Collects recent car-industry news articles and lets the channel owner choose topics.</li>
+    <li>Writes an original narration script, generates a voice-over and renders a 16:9 video with subtitles.</li>
+    <li>Uploads the finished video, title, description, tags and thumbnail to the owner's YouTube channel using the YouTube Data API.</li>
+  </ul>
+
+  <h2>How it uses Google and YouTube data</h2>
+  <p>AutoVideo Studio runs locally on the owner's computer. It asks for these Google permissions:</p>
+  <ul>
+    <li><code>youtube.upload</code> — to upload videos and thumbnails to the signed-in channel;</li>
+    <li><code>youtube.readonly</code> — to show the connected channel's name.</li>
+  </ul>
+  <p>It never deletes or edits existing videos, never reads comments, subscribers or analytics, and never shares data with anyone. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a>.</p>
+
+  <p class="small">AutoVideo Studio uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+</main>
+<footer><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · <a href="https://github.com/carreviewchannel22-netizen/autovideo-studio/issues">Contact</a></footer>
+</body>
+</html>
